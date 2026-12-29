@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parquímetro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <div class="conteudo">
+
+            <h1>Parquímetro</h1>
+
+            <p>R$ 1,00 - 30 minutos</p>
+            <p>R$ 1,75 - 60 minutos</p>
+            <p>R$ 3,00 - 120 minutos</p>
+
+            <form id="formulario">
+                <label for="valor">Informe o valor:</label>
+
+                <input type="text" id="valor" 
+                    inputmode="decimal" placeholder="R$ 0,00" required>
+
+                <button type="submit">Calcular</button>
+            </form>
+
+            <p id="resultado"></p>
+
+        </div>
+
+        <div class="imagem">
+            <img src="parquimetro.png" alt="Parquímetro">
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
